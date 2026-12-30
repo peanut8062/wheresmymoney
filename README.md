@@ -1,1 +1,3 @@
 # wheresmymoney
+
+Ideas...
